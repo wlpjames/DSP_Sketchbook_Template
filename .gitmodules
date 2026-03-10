@@ -1,6 +1,6 @@
 [submodule "Submodules/DSP-Sketchbook"]
 	path = Submodules/DSP-Sketchbook
-	url = https://github.com/wlpjames/DSP-Sketchbook.git
+	url = https://github.com/wlpjames/DSP_Sketchbook.git
 [submodule "Submodules/JUCE"]
 	path = Submodules/JUCE
 	url = https://github.com/juce-framework/JUCE.git
